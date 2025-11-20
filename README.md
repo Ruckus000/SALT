@@ -81,6 +81,40 @@ pip install AutoROM
 AutoROM --accept-license
 ```
 
+## 🤖 Bot Evolution System
+
+Want to build a bot that plays the game for you? This project includes a complete **parameter evolution system** that creates self-improving bots!
+
+### Quick Start
+
+```bash
+# Run evolution (watch bots learn in real-time!)
+python run_evolution.py
+
+# Watch your best bot play
+python run_evolution.py --watch
+
+# View evolution statistics
+python view_evolution_stats.py
+```
+
+### How It Works
+
+Instead of deep reinforcement learning, this uses **genetic algorithms**:
+- Each bot has "DNA" with parameters (aggression, dodge timing, fire rate, etc.)
+- Bots play the game and earn fitness scores
+- Best bots survive and create offspring through mutation and crossover
+- Over generations, strategies naturally improve!
+
+**Key advantages:**
+- ✅ See improvement in **minutes**, not hours/days
+- ✅ No GPU required
+- ✅ Understandable - you can see WHY bots improve
+- ✅ Saves progress between sessions
+- ✅ Super fun to watch!
+
+For complete documentation, see **[BOT_README.md](BOT_README.md)**
+
 ## Resources
 
 - [Gymnasium Documentation](https://gymnasium.farama.org/)
