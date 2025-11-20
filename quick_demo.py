@@ -28,6 +28,12 @@ if __name__ == "__main__":
     # Import here so users see the message first
     from run_evolution import EvolutionRunner
 
+    print("\n✅ Using FIXED bot with proper vision and game understanding!")
+    print("   - Frame differencing for motion detection")
+    print("   - Proper player/enemy detection")
+    print("   - Improved fitness function")
+    print("   - All DNA parameters utilized\n")
+
     # Create runner with demo settings
     runner = EvolutionRunner(
         population_size=5,

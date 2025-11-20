@@ -14,7 +14,7 @@ import time
 from typing import Optional
 
 from bot_dna import BotDNA
-from evolving_bot import EvolvingBot
+from evolving_bot_fixed import EvolvingBotFixed as EvolvingBot
 from evolution_manager import EvolutionManager
 
 
